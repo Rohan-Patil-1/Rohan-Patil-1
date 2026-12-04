@@ -23,7 +23,7 @@ M.S. in Computer Science, DePaul University. NIH-funded research on deep learnin
 
 ## Research
 
-- **VS-EDGE** — Siamese network + VAE augmentation for lung nodule spiculation classification, LIDC-IDRI. Accepted IEEE eScience 2026. [Repo](https://github.com/Rohan-Patil-1/Semantic-Similarity-based-Classifier)
+- **VS-EDGE** — Siamese network + VAE augmentation for lung nodule spiculation classification, LIDC-IDRI. Published IEEE eScience 2026. [Repo](https://github.com/Rohan-Patil-1/Semantic-Similarity-based-Classifier)
 - **FPI-6** — automated Foot Posture Index (FPI-6) scoring, ResNet50 + Bio_ClinicalBERT.
 - **ViSTa-PD** — TCN framework translating video to sensor signals for Parkinson's motor assessment. Accepted IEEE MMSP 2026.
 
