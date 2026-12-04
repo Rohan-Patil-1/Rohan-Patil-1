@@ -11,20 +11,21 @@
 
 M.S. in Computer Science, DePaul University. NIH-funded research on deep learning for medical imaging, metric learning, and explainable AI.
 
-
 ---
 
-## Building
+## Recent Work & Project Status
 
-**[Daily AI News Agent](https://github.com/Rohan-Patil-1/AI-news-agent)** — automated daily pipeline (GitHub Actions cron) that pulls AI news from RSS feeds and Hacker News, dedupes, and uses Gemini to rank the top 5 stories by significance with reasoning attached. Writes and auto-commits a markdown digest daily.
+- **[Strain Check](https://github.com/Rohan-Patil-1/strain-check)** — client-side ergonomic strain-screening prototype for ordinary phone video. The Python and browser pipelines support pose estimation, joint-angle analysis, prototype RULA/REBA scoring, motion estimates, and downloadable reports. **Status:** core prototype implementation complete; optional validation can be done with local sample videos. This is not medical or formal workplace-safety advice.
+- **[Job Intelligence & Career Optimization Platform](https://github.com/Rohan-Patil-1/Job-Intelligence-Career-Optimization-Platform)** — job-market analysis and candidate-opportunity evaluation with source-aware enrichment. **Status:** Phases 1 and 2 are implemented and merged into `main`; Phase 3 is not included in the current project scope.
+- **[Loop Pulse](https://github.com/sabalalani/LoopPulse)** — economic-safety intelligence platform for Chicago's Loop, with economic-impact, ROI simulation, and stakeholder dashboards. Recent contributions include dashboard/graph fixes and Plotly map API support.
 
 ---
 
 ## Research
 
 - **VS-EDGE** — Siamese network + VAE augmentation for lung nodule spiculation classification, LIDC-IDRI. Accepted IEEE eScience 2026. [Repo](https://github.com/Rohan-Patil-1/Semantic-Similarity-based-Classifier)
-- **FPI-6** — automated Foot Posture Index (FPI-6) scoring, ResNet50 + Bio_ClinicalBERT. 
-- **ViSTa-PD** — TCN framework translating video to sensor signals for Parkinson's motor assessment. Accepted IEEE MMSP 2026. 
+- **FPI-6** — automated Foot Posture Index (FPI-6) scoring, ResNet50 + Bio_ClinicalBERT.
+- **ViSTa-PD** — TCN framework translating video to sensor signals for Parkinson's motor assessment. Accepted IEEE MMSP 2026.
 
 Also published: SPIE Medical Imaging 2026, IEEE EMBC, IEEE MRTM 2023.
 
@@ -32,9 +33,9 @@ Also published: SPIE Medical Imaging 2026, IEEE EMBC, IEEE MRTM 2023.
 
 ## Other Projects
 
-- **[Image-to-Poem Generator](https://github.com/Rohan-Patil-1/Image-to-Poem-Generation-Using-Deep-Generative-Models)** — cross-modal image-to-text generation
-- **Zero-Shot Industrial Anomaly Detection** — DBSCAN, 0.828 AUC-ROC across 15 MVTec AD categories
-- **Loop Pulse** — economic forecasting dashboard for Chicago's Loop
+- **[Daily AI News Agent](https://github.com/Rohan-Patil-1/AI-news-agent)** — automated pipeline that collects AI news, deduplicates stories, and uses Gemini to rank and explain the top five.
+- **[Image-to-Poem Generator](https://github.com/Rohan-Patil-1/Image-to-Poem-Generation-Using-Deep-Generative-Models)** — cross-modal image-to-text generation.
+- **Zero-Shot Industrial Anomaly Detection** — DBSCAN, 0.828 AUC-ROC across 15 MVTec AD categories.
 
 ---
 
@@ -64,11 +65,9 @@ Also published: SPIE Medical Imaging 2026, IEEE EMBC, IEEE MRTM 2023.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="32" alt="aws" />
 </div>
 
-**Also:** LangGraph · Gemini / LLM APIs · RAG · GitHub Actions
+**Also:** LangGraph · Gemini / LLM APIs · RAG · GitHub Actions · SQLAlchemy · SQLite
 
 ---
-
-
 
 ## Connect
 
